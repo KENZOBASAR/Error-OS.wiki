@@ -2,7 +2,7 @@ You can modify _hs.asm_
 
 # But to build...
 
-Install NASM and copy nasm.exe to project directory and type this command.
+Install NASM and copy nasm.exe or linux, I don't know. to project directory and type this command.
 `nasm -o hs.bin -f hs.asm`
 
 If you use _Linux_ paste this command into terminal (cd into project directory) 
